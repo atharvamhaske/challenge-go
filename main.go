@@ -121,3 +121,4 @@ func findTopperPerUniversity(gs []StudentStat) map[string]StudentStat {
 	}
 	return result
 }
+//skip first index from csv as it contains table structure for the csv only 
